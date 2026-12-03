@@ -12,12 +12,12 @@ Outside of work, I love traveling, not just as a tourist but by living and worki
 
 | Project | Description | Code |
 |---|---|---|
-| **Bachelor's Thesis** (in progress) | Detecting unexpectedly low pedestrian activity in Melbourne sensor data, comparing a robust median baseline with XGBoost | University project |
-| **Hallucination Detection in LLMs** | Group project: chat application that detects hallucinations via uncertainty quantification and visualizes model confidence for users | University project |
-| **GAIA AI Agent** | Individual certification project: AI agent with smolagents and the Gemini API, 95% on GAIA benchmark questions | [gaia-agent](https://github.com/philippschoenfeldps-sys/gaia-agent) |
-| **Deutsche Bahn Delay Analytics** | End-to-end pipeline from the Deutsche Bahn API to a PostgreSQL data warehouse and two Tableau dashboards | [db-delay-dwh](https://github.com/philippschoenfeldps-sys/db-delay-dwh) |
-| **PLM Checklist Prototype** | Power Platform prototype replacing a VBA-based checklist at Reinhausen, as developer and internal product owner | Company project |
-| **Dungeon Crawler** | Object-oriented console game in Java with 21 classes and procedurally generated dungeons | [Repo name or "University project"] |
+| **Bachelor's Thesis** (in progress) | Anomaly detection pipeline that learns normal pedestrian activity per location and hour from Melbourne sensor data, flags unusually quiet periods and separates real drops from sensor outages. Benchmarks a robust median baseline against XGBoost using synthetic anomalies and a second city | University project |
+| **Hallucination Detection in LLMs** (group project) | Compared uncertainty quantification methods on TriviaQA across several LLMs and built a Streamlit chat that shows users how confident the model is in each answer | University project |
+| **GAIA AI Agent** (individual certification project) | Multi-step agent that plans its approach, searches the web, transcribes audio, analyzes files and executes code. Built with smolagents and the Gemini API, scoring 95% (19 of 20) on the GAIA benchmark | [gaia-agent](https://github.com/philippschoenfeldps-sys/gaia-agent) |
+| **Deutsche Bahn Delay Analytics** | Collected real-time data for six Bavarian stations via the Deutsche Bahn API, modeled it in a PostgreSQL data warehouse (Docker) and analyzed punctuality in two Tableau dashboards | [db-delay-dwh](https://github.com/philippschoenfeldps-sys/db-delay-dwh) |
+| **PLM Checklist Prototype** | Power Platform solution (Power Apps, Dataverse, Power Automate) replacing a VBA-based Excel checklist that guides all project managers at Reinhausen, built as developer and internal product owner | Company project |
+| **Dungeon Crawler** | Turn-based console game in Java for two players, with 21 classes, status effects and procedurally generated dungeons | University project |
 
 ## Tech Stack
 
