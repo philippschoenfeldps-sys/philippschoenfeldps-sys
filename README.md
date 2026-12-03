@@ -25,6 +25,8 @@ Outside of work, I love traveling, not just as a tourist but by living and worki
 
 [![Languages](https://skillicons.dev/icons?i=python,java,ts,js,html,postgres,mysql)](https://skillicons.dev)
 
+![VBA](https://img.shields.io/badge/VBA-217346)
+
 **Machine Learning & AI**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
@@ -35,21 +37,20 @@ Outside of work, I love traveling, not just as a tourist but by living and worki
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
 ![smolagents](https://img.shields.io/badge/smolagents-FFD21E?logo=huggingface&logoColor=black)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?logo=googlegemini&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
+
 
 **Data, Tools & Platforms**
 
-[![Tools](https://skillicons.dev/icons?i=docker,git,vscode,flask)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=docker,git,flask)](https://skillicons.dev)
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627)
 ![Power Platform](https://img.shields.io/badge/Power%20Platform-742774)
-![VBA](https://img.shields.io/badge/VBA-217346)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white)
 
 ## Connect
 
