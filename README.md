@@ -42,7 +42,7 @@ Outside of work, I love traveling, not just as a tourist but by living and worki
 
 **Data, Tools & Platforms**
 
-[![Tools](https://skillicons.dev/icons?i=docker,git,github,gitlab,vscode,flask)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=docker,git,vscode,flask)](https://skillicons.dev)
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627)
 ![Power Platform](https://img.shields.io/badge/Power%20Platform-742774)
