@@ -1,16 +1,57 @@
-## Hi there 👋
+## Heyy, I'm Philipp 👋
 
-<!--
-**philippschoenfeldps-sys/philippschoenfeldps-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Sc. Information Systems Student | University of Regensburg | Focus on Applied Machine Learning, Data Analytics & Project Management**
 
-Here are some ideas to get you started:
+How can we tell when a language model is hallucinating? How does an AI agent plan its next step? What can real-time data reveal about where a transport network falls short? Can machine learning help a city notice when a street is quieter than it should be?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Questions like these connect my interests in machine learning, data analytics, and project management. Each one grew out of a project I have worked on. What I enjoy most is bringing structure to complex problems and turning data into well-founded decisions.
+
+Outside of work, I love traveling, not just as a tourist but by living and working in other countries and immersing myself in their culture. That is why I am open to opportunities worldwide.
+
+## Projects
+
+| Project | Description | Code |
+|---|---|---|
+| **Bachelor's Thesis** (in progress) | Detecting unexpectedly low pedestrian activity in Melbourne sensor data, comparing a robust median baseline with XGBoost | University project |
+| **Hallucination Detection in LLMs** | Group project: chat application that detects hallucinations via uncertainty quantification and visualizes model confidence for users | University project |
+| **GAIA AI Agent** | Individual certification project: AI agent with smolagents and the Gemini API, 95% on GAIA benchmark questions | [gaia-agent](https://github.com/philippschoenfeldps-sys/gaia-agent) |
+| **Deutsche Bahn Delay Analytics** | End-to-end pipeline from the Deutsche Bahn API to a PostgreSQL data warehouse and two Tableau dashboards | [db-delay-dwh](https://github.com/philippschoenfeldps-sys/db-delay-dwh) |
+| **PLM Checklist Prototype** | Power Platform prototype replacing a VBA-based checklist at Reinhausen, as developer and internal product owner | Company project |
+| **Dungeon Crawler** | Object-oriented console game in Java with 21 classes and procedurally generated dungeons | [Repo name or "University project"] |
+
+## Tech Stack
+
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=python,java,ts,js,html,postgres,mysql)](https://skillicons.dev)
+
+**Machine Learning & AI**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4051B5)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![smolagents](https://img.shields.io/badge/smolagents-FFD21E?logo=huggingface&logoColor=black)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+
+**Data, Tools & Platforms**
+
+[![Tools](https://skillicons.dev/icons?i=docker,git,github,gitlab,vscode,flask)](https://skillicons.dev)
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627)
+![Power Platform](https://img.shields.io/badge/Power%20Platform-742774)
+![VBA](https://img.shields.io/badge/VBA-217346)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF)
+![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white)
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/philipp-sch%C3%B6nfeld-bab367370/)
+[![Tableau Public](https://img.shields.io/badge/Tableau%20Public-E97627)](https://public.tableau.com/app/profile/philipp.sch.nfeld/vizzes)
