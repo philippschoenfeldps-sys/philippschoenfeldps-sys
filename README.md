@@ -1,6 +1,6 @@
 ## Heyy, I'm Philipp 👋
 
-**B.Sc. Information Systems Student | University of Regensburg | Focus on Applied Machine Learning, Data Analytics & Project Management**
+**Information Systems student with a focus on Applied Machine Learning, Data Analytics & Project Management**
 
 How can we tell when a language model is hallucinating? How does an AI agent plan its next step? What can real-time data reveal about where a transport network falls short? Can machine learning help a city notice when a street is quieter than it should be?
 
